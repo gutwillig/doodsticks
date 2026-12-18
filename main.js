@@ -14,13 +14,17 @@
     var row = el("div", "product");
     row.id = "product-" + p.id;
 
-    if (p.photo) {
-      var photo = el("div", "product-photo");
-      var img = el("img");
-      img.src = p.photo;
-      img.alt = p.name;
-      img.loading = "lazy";
-      photo.appendChild(img);
+    // Every row gets a photo slot so names line up; an empty one is just a spacer.
+    var anyPhoto = products.some(function (q) { return q.photo; });
+    if (anyPhoto) {
+      var photo = el("div", "product-photo" + (p.photo ? "" : " product-photo--empty"));
+      if (p.photo) {
+        var img = el("img");
+        img.src = p.photo;
+        img.alt = p.name;
+        img.loading = "lazy";
+        photo.appendChild(img);
+      }
       row.appendChild(photo);
     }
 

@@ -8,9 +8,10 @@ Homepage for Dood Sticks, post-poop matches. It's a plain static site with no bu
 - `styles.css`: styles (desktop, plus a mobile layout under 760px)
 - `config.js`: **products, prices, photos and Stripe links. Edit this one.**
 - `main.js`: builds the shop rows from `config.js`
-- `images/products/`: background-removed product photos (PNG) used on the site
-- `photos/originals/`: original photos, kept so the cutouts can be redone
-- `scripts/remove-bg.sh`: removes backgrounds from the photos in `photos/originals/`
+- `images/products/`: web-size background-removed product photos used on the site
+- `photos/originals/`: source photos (JPEGs converted from the camera raws)
+- `photos/cutouts/`: full-size transparent PNGs, for sending out
+- `scripts/remove-bg.sh` + `scripts/cutout.swift`: background removal (macOS built-in, nothing to install)
 
 ## Run it locally
 
@@ -40,4 +41,4 @@ A button with no link shows "Coming soon" and can't be clicked.
 scripts/remove-bg.sh
 ```
 
-This reads every image in `photos/originals/` and writes a transparent PNG for each one to `images/products/`. It needs `rembg` (`pipx install "rembg[cli]"`). Then set `photo: "images/products/<name>.png"` for the product in `config.js`.
+This cuts out every image in `photos/originals/` using macOS's built-in subject detection, the same feature as "Copy Subject" in Photos. It writes a full-size PNG to `photos/cutouts/` and a 720px web copy to `images/products/`. Then set `photo: "images/products/<name>.png"` for the product in `config.js`.

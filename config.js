@@ -19,7 +19,7 @@ window.DOOD_CONFIG = {
       name: "Dood Sticks + Match Stash",
       blurb: "A pack plus our ceramic match stash, so the bathroom always has backup.",
       price: "$14.99",
-      photo: "",
+      photo: "images/products/match-stash.png",
       stripeLink: ""
     },
     {
