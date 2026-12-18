@@ -12,7 +12,7 @@ window.DOOD_CONFIG = {
       blurb: "One pack of 3-inch post-poop matches.",
       price: "$5.99",
       photo: "images/products/matchbox.png",
-      stripeLink: ""
+      stripeLink: "https://buy.stripe.com/test_bJedR835w0tEfvX0KH5c402"
     },
     {
       id: "match-stash",
