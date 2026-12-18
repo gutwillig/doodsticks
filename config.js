@@ -20,7 +20,7 @@ window.DOOD_CONFIG = {
       blurb: "A pack plus our ceramic match stash, so the bathroom always has backup.",
       price: "$14.99",
       photo: "images/products/match-stash.png",
-      stripeLink: ""
+      stripeLink: "https://buy.stripe.com/test_aFa4gyaxY7W66Zrdxt5c401"
     },
     {
       id: "fam-pack",
@@ -28,7 +28,7 @@ window.DOOD_CONFIG = {
       blurb: "One for the bathroom, one for the car, one for your buddy's place.",
       price: "$19.99",
       photo: "images/products/fam-pack.png",
-      stripeLink: ""
+      stripeLink: "https://buy.stripe.com/test_eVq14m7lMccmcjLdxt5c400"
     }
   ]
 };
