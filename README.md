@@ -41,4 +41,4 @@ A button with no link shows "Coming soon" and can't be clicked.
 scripts/remove-bg.sh
 ```
 
-This cuts out every image in `photos/originals/` using macOS's built-in subject detection, the same feature as "Copy Subject" in Photos. It writes a full-size PNG to `photos/cutouts/` and a 720px web copy to `images/products/`. Then set `photo: "images/products/<name>.png"` for the product in `config.js`.
+This cuts out every image in `photos/originals/` using macOS's built-in subject detection, the same feature as "Copy Subject" in Photos. It writes a full-size PNG to `photos/cutouts/` and a 400px web copy to `images/products/`. Then set `photo: "images/products/<name>.png"` for the product in `config.js`.

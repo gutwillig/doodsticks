@@ -11,7 +11,7 @@ window.DOOD_CONFIG = {
       name: "Dood Sticks Matchbox",
       blurb: "One pack of 3-inch post-poop matches.",
       price: "$5.99",
-      photo: "",
+      photo: "images/products/matchbox.png",
       stripeLink: ""
     },
     {
@@ -27,7 +27,7 @@ window.DOOD_CONFIG = {
       name: "Fam Pack",
       blurb: "One for the bathroom, one for the car, one for your buddy's place.",
       price: "$19.99",
-      photo: "",
+      photo: "images/products/fam-pack.png",
       stripeLink: ""
     }
   ]
