@@ -29,7 +29,7 @@ Each product's button opens a Stripe Payment Link. There's no server or cart.
 2. Create a Payment Link for each one. Under the link's options:
    - Let customers adjust quantity.
    - Collect shipping addresses (US only).
-   - Add shipping rates. Payment Links can't make shipping free only above $35 across separate links, so pick a flat rate or free shipping per product.
+   - Add the shipping rate: $2.99 flat, US only (Product catalog → Shipping rates).
    - Set the confirmation page to redirect back to the site if you like.
 3. Paste each link into `stripeLink` in `config.js`. Use test-mode links (`https://buy.stripe.com/test_...`) first.
 
